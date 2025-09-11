@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOM Bookstore</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-gray-100 min-h-screen p-6">
+  <div class="max-w-3xl mx-auto">
+    <h1 class="text-3xl font-bold mb-4 text-center">📚 DOM Bookstore</h1>
+    
+    <form id="book-form" class="flex gap-2 mb-6">
+      <input type="text" id="title" placeholder="Book Title" class="flex-1 p-2 border rounded" required />
+      <input type="text" id="author" placeholder="Author" class="flex-1 p-2 border rounded" required />
+      <button type="submit" class="bg-blue-600 text-white px-4 rounded hover:bg-blue-700">Add Book</button>
+    </form>
+
+    <ul id="book-list" class="space-y-4"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
